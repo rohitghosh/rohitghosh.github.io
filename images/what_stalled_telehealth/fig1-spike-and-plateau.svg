@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="680" height="300" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="14" font-weight="bold" fill="#000000">Telehealth spiked to 31% of visits in spring 2020, then settled near 7%</text>
+<text x="20.0" y="50.0" font-size="12" fill="#444444">Share of US outpatient visits done by telehealth, health systems in Epic's records</text>
+<line x1="60.0" y1="270.0" x2="650.0" y2="270.0" stroke="#000000" stroke-width="1"/>
+<text x="52.0" y="274.0" font-size="12" text-anchor="end" fill="#444444">0%</text>
+<line x1="60.0" y1="215.7" x2="650.0" y2="215.7" stroke="#e5e5e5" stroke-width="1"/>
+<text x="52.0" y="219.7" font-size="12" text-anchor="end" fill="#444444">10%</text>
+<line x1="60.0" y1="161.4" x2="650.0" y2="161.4" stroke="#e5e5e5" stroke-width="1"/>
+<text x="52.0" y="165.4" font-size="12" text-anchor="end" fill="#444444">20%</text>
+<line x1="60.0" y1="107.1" x2="650.0" y2="107.1" stroke="#e5e5e5" stroke-width="1"/>
+<text x="52.0" y="111.1" font-size="12" text-anchor="end" fill="#444444">30%</text>
+<line x1="118.6" y1="270.0" x2="118.6" y2="275.0" stroke="#000000" stroke-width="1"/>
+<text x="118.6" y="290.0" font-size="12" text-anchor="middle" fill="#444444">2020</text>
+<line x1="196.5" y1="270.0" x2="196.5" y2="275.0" stroke="#000000" stroke-width="1"/>
+<text x="196.5" y="290.0" font-size="12" text-anchor="middle" fill="#444444">2021</text>
+<line x1="274.3" y1="270.0" x2="274.3" y2="275.0" stroke="#000000" stroke-width="1"/>
+<text x="274.3" y="290.0" font-size="12" text-anchor="middle" fill="#444444">2022</text>
+<line x1="352.0" y1="270.0" x2="352.0" y2="275.0" stroke="#000000" stroke-width="1"/>
+<text x="352.0" y="290.0" font-size="12" text-anchor="middle" fill="#444444">2023</text>
+<line x1="429.8" y1="270.0" x2="429.8" y2="275.0" stroke="#000000" stroke-width="1"/>
+<text x="429.8" y="290.0" font-size="12" text-anchor="middle" fill="#444444">2024</text>
+<line x1="507.7" y1="270.0" x2="507.7" y2="275.0" stroke="#000000" stroke-width="1"/>
+<text x="507.7" y="290.0" font-size="12" text-anchor="middle" fill="#444444">2025</text>
+<line x1="585.5" y1="270.0" x2="585.5" y2="275.0" stroke="#000000" stroke-width="1"/>
+<text x="585.5" y="290.0" font-size="12" text-anchor="middle" fill="#444444">2026</text>
+<polyline points="69.4,268.9 89.0,268.9 108.6,268.9 128.2,255.3 147.3,100.6 166.9,196.2 186.5,193.5 206.1,194.5 225.1,220.6 244.7,228.2 264.3,228.2 283.9,219.5 302.8,231.5 322.4,233.1 342.0,232.5 361.6,233.6 380.6,237.4 400.2,238.5" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="69.4" cy="268.9" r="2.5" fill="#000000"/>
+<circle cx="89.0" cy="268.9" r="2.5" fill="#000000"/>
+<circle cx="108.6" cy="268.9" r="2.5" fill="#000000"/>
+<circle cx="128.2" cy="255.3" r="2.5" fill="#000000"/>
+<circle cx="147.3" cy="100.6" r="2.5" fill="#000000"/>
+<circle cx="166.9" cy="196.2" r="2.5" fill="#000000"/>
+<circle cx="186.5" cy="193.5" r="2.5" fill="#000000"/>
+<circle cx="206.1" cy="194.5" r="2.5" fill="#000000"/>
+<circle cx="225.1" cy="220.6" r="2.5" fill="#000000"/>
+<circle cx="244.7" cy="228.2" r="2.5" fill="#000000"/>
+<circle cx="264.3" cy="228.2" r="2.5" fill="#000000"/>
+<circle cx="283.9" cy="219.5" r="2.5" fill="#000000"/>
+<circle cx="302.8" cy="231.5" r="2.5" fill="#000000"/>
+<circle cx="322.4" cy="233.1" r="2.5" fill="#000000"/>
+<circle cx="342.0" cy="232.5" r="2.5" fill="#000000"/>
+<circle cx="361.6" cy="233.6" r="2.5" fill="#000000"/>
+<circle cx="380.6" cy="237.4" r="2.5" fill="#000000"/>
+<circle cx="400.2" cy="238.5" r="2.5" fill="#000000"/>
+<polyline points="413.1,234.2 426.1,230.9 445.5,232.5 465.1,233.6 484.7,233.1 504.1,231.5 523.3,232.5 542.9,233.1 562.5,232.5 581.8,230.4 601.0,230.9 620.6,230.4 640.2,230.4" fill="none" stroke="#000000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="413.1" cy="234.2" r="2.5" fill="#000000"/>
+<circle cx="426.1" cy="230.9" r="2.5" fill="#000000"/>
+<circle cx="445.5" cy="232.5" r="2.5" fill="#000000"/>
+<circle cx="465.1" cy="233.6" r="2.5" fill="#000000"/>
+<circle cx="484.7" cy="233.1" r="2.5" fill="#000000"/>
+<circle cx="504.1" cy="231.5" r="2.5" fill="#000000"/>
+<circle cx="523.3" cy="232.5" r="2.5" fill="#000000"/>
+<circle cx="542.9" cy="233.1" r="2.5" fill="#000000"/>
+<circle cx="562.5" cy="232.5" r="2.5" fill="#000000"/>
+<circle cx="581.8" cy="230.4" r="2.5" fill="#000000"/>
+<circle cx="601.0" cy="230.9" r="2.5" fill="#000000"/>
+<circle cx="620.6" cy="230.4" r="2.5" fill="#000000"/>
+<circle cx="640.2" cy="230.4" r="2.5" fill="#000000"/>
+<text x="156.3" y="104.6" font-size="12" font-weight="bold" fill="#000000">31.2% in Apr–Jun 2020</text>
+<text x="644.2" y="218.4" font-size="12" font-weight="bold" text-anchor="end" fill="#000000">7.3% in Sep 2026</text>
+</svg>

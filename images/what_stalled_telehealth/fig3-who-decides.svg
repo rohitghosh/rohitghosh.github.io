@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#000000"/></marker></defs>
+<rect x="0" y="0" width="680" height="300" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="14" font-weight="bold" fill="#000000">Under fee-for-service, whoever decides the next visit doesn't pay for it</text>
+<rect x="20.0" y="52.0" width="200.0" height="100.0" fill="#ffffff" stroke="#000000" stroke-width="1" rx="6"/>
+<text x="34.0" y="78.0" font-size="14" font-weight="bold" fill="#000000">The clinic</text>
+<text x="34.0" y="102.0" font-size="12" fill="#000000">Decides the next visit</text>
+<text x="34.0" y="120.0" font-size="12" fill="#444444">Paid per visit, so a</text>
+<text x="34.0" y="138.0" font-size="12" fill="#444444">return visit is another fee</text>
+<rect x="240.0" y="52.0" width="200.0" height="100.0" fill="#ffffff" stroke="#000000" stroke-width="1" rx="6"/>
+<text x="254.0" y="78.0" font-size="14" font-weight="bold" fill="#000000">The payer</text>
+<text x="254.0" y="102.0" font-size="12" fill="#000000">Pays for the whole episode</text>
+<text x="254.0" y="120.0" font-size="12" fill="#444444">Return visits, ER trips and</text>
+<text x="254.0" y="138.0" font-size="12" fill="#444444">admissions; books nothing</text>
+<rect x="460.0" y="52.0" width="200.0" height="100.0" fill="#ffffff" stroke="#000000" stroke-width="1" rx="6"/>
+<text x="474.0" y="78.0" font-size="14" font-weight="bold" fill="#000000">The patient</text>
+<text x="474.0" y="102.0" font-size="12" fill="#000000">Spends the afternoon</text>
+<text x="474.0" y="120.0" font-size="12" fill="#444444">About two hours a visit,</text>
+<text x="474.0" y="138.0" font-size="12" fill="#444444">and can't judge the need</text>
+<line x1="120.0" y1="152" x2="120.0" y2="194" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<line x1="340.0" y1="152" x2="340.0" y2="194" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<rect x="20.0" y="196.0" width="420.0" height="84.0" fill="#eeeeee" stroke="#000000" stroke-width="1.5" rx="6"/>
+<text x="34.0" y="222.0" font-size="14" font-weight="bold" fill="#000000">An owner is both clinic and payer</text>
+<text x="34.0" y="244.0" font-size="12" fill="#000000">Kaiser Permanente, the VA, the NHS</text>
+<text x="34.0" y="262.0" font-size="12" fill="#444444">Paid per member, so every leak is its own cost</text>
+</svg>
