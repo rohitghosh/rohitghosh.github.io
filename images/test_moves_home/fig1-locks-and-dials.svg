@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 318" width="680" height="318" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#000000"/></marker><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="5" stroke="#000000" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="680" height="318" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="14" fill="#000000" font-weight="bold">Two locks decide whether a test can move home. Four dials decide how far it gets.</text>
+<text x="20.0" y="50.0" font-size="12" fill="#444444">The six questions to ask of any test that wants to leave the clinic</text>
+<text x="20.0" y="84.0" font-size="11" fill="#444444" font-weight="bold">TWO LOCKS</text>
+<text x="92.0" y="84.0" font-size="11" fill="#444444">yes or no: if either stays shut, so does the clinic door</text>
+<rect x="20.0" y="94.0" width="305.0" height="70.0" fill="#ffffff" stroke="#000000" stroke-width="2" rx="6"/>
+<text x="34.0" y="118.0" font-size="14" fill="#000000" font-weight="bold">Can</text>
+<text x="34.0" y="137.0" font-size="12" fill="#000000">Can an untrained person get an answer</text>
+<text x="34.0" y="154.0" font-size="12" fill="#444444">good enough to act on?</text>
+<rect x="355.0" y="94.0" width="305.0" height="70.0" fill="#ffffff" stroke="#000000" stroke-width="2" rx="6"/>
+<text x="369.0" y="118.0" font-size="14" fill="#000000" font-weight="bold">May</text>
+<text x="369.0" y="137.0" font-size="12" fill="#000000">Does the law, or the seller, let it into</text>
+<text x="369.0" y="154.0" font-size="12" fill="#444444">lay hands, and on what terms?</text>
+<line x1="325.0" y1="129.0" x2="353.0" y2="129.0" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="20.0" y="196.0" font-size="11" fill="#444444" font-weight="bold">FOUR DIALS</text>
+<text x="96.0" y="196.0" font-size="11" fill="#444444">they multiply, so one near zero sinks the lot</text>
+<rect x="20.0" y="206.0" width="170.0" height="94.0" fill="#ffffff" stroke="#000000" stroke-width="1" rx="6"/>
+<text x="34.0" y="230.0" font-size="14" fill="#000000" font-weight="bold">Demand</text>
+<text x="34.0" y="249.0" font-size="12" fill="#000000">How many people feel</text>
+<text x="34.0" y="266.0" font-size="12" fill="#444444">the question, and how</text>
+<text x="34.0" y="283.0" font-size="12" fill="#444444">often it comes back</text>
+<text x="205.0" y="258.0" font-size="20" fill="#000000" text-anchor="middle">×</text>
+<rect x="220.0" y="206.0" width="330.0" height="94.0" fill="#ffffff" stroke="#000000" stroke-width="1" rx="6"/>
+<text x="234.0" y="230.0" font-size="14" fill="#000000" font-weight="bold">Share of those moments that end in action</text>
+<text x="234.0" y="249.0" font-size="12"><tspan fill="#444444">Up with </tspan><tspan fill="#000000" font-weight="bold">Want</tspan><tspan fill="#444444">: what the payer gains per answer</tspan></text>
+<text x="234.0" y="266.0" font-size="12"><tspan fill="#444444">Down with </tspan><tspan fill="#000000" font-weight="bold">friction to get</tspan><tspan fill="#444444">: cost, effort, to hand</tspan></text>
+<text x="234.0" y="283.0" font-size="12"><tspan fill="#444444">Down with </tspan><tspan fill="#000000" font-weight="bold">friction to act</tspan><tspan fill="#444444">: a clinician needed</tspan></text>
+<text x="565.0" y="258.0" font-size="20" fill="#000000" text-anchor="middle">=</text>
+<rect x="580.0" y="206.0" width="80.0" height="94.0" fill="#000000" stroke="#000000" stroke-width="1" rx="6"/>
+<text x="620.0" y="240.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">Reach</text>
+<text x="620.0" y="259.0" font-size="12" fill="#ffffff" text-anchor="middle">people who</text>
+<text x="620.0" y="276.0" font-size="12" fill="#ffffff" text-anchor="middle">test and act</text>
+</svg>

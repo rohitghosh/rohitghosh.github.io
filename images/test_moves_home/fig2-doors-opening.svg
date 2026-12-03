@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 664" width="680" height="664" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#000000"/></marker><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="5" stroke="#000000" stroke-width="1.2"/></pattern></defs>
+<rect x="0" y="0" width="680" height="664" fill="#ffffff"/>
+<text x="20.0" y="30.0" font-size="14" fill="#000000" font-weight="bold">Moving home is a run of doors opening, often decades apart, and some shut again</text>
+<text x="20.0" y="50.0" font-size="12" fill="#444444">When each test could be done at home in the US, and on what terms</text>
+<rect x="20.0" y="63.0" width="18.0" height="8.0" fill="#000000"/>
+<text x="44.0" y="72.0" font-size="11" fill="#444444">over the counter</text>
+<rect x="142.0" y="63.0" width="18.0" height="8.0" fill="#b5b5b5"/>
+<text x="166.0" y="72.0" font-size="11" fill="#444444">home, clinician or lab in the loop</text>
+<line x1="358.0" y1="67.0" x2="376.0" y2="67.0" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="382.0" y="72.0" font-size="11" fill="#444444">clinic or lab only</text>
+<rect x="480.0" y="63.0" width="18.0" height="8.0" fill="url(#hatch)" stroke="#000000" stroke-width="0.8"/>
+<text x="504.0" y="72.0" font-size="11" fill="#444444">pulled</text>
+<circle cx="560.0" cy="67.0" r="3.5" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="568.0" y="72.0" font-size="11" fill="#444444">opened</text>
+<text x="615.0" y="72.0" font-size="13" fill="#000000" font-weight="bold">×</text>
+<text x="625.0" y="72.0" font-size="11" fill="#444444">shut</text>
+<line x1="263.1" y1="88.0" x2="263.1" y2="630.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="263.1" y="648.0" font-size="12" fill="#444444" text-anchor="middle">1970</text>
+<line x1="333.2" y1="88.0" x2="333.2" y2="630.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="333.2" y="648.0" font-size="12" fill="#444444" text-anchor="middle">1980</text>
+<line x1="403.3" y1="88.0" x2="403.3" y2="630.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="403.3" y="648.0" font-size="12" fill="#444444" text-anchor="middle">1990</text>
+<line x1="473.4" y1="88.0" x2="473.4" y2="630.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="473.4" y="648.0" font-size="12" fill="#444444" text-anchor="middle">2000</text>
+<line x1="543.5" y1="88.0" x2="543.5" y2="630.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="543.5" y="648.0" font-size="12" fill="#444444" text-anchor="middle">2010</text>
+<line x1="613.6" y1="88.0" x2="613.6" y2="630.0" stroke="#e5e5e5" stroke-width="1"/>
+<text x="613.6" y="648.0" font-size="12" fill="#444444" text-anchor="middle">2020</text>
+<line x1="228.0" y1="630.0" x2="662.0" y2="630.0" stroke="#000000" stroke-width="1"/>
+<text x="20.0" y="106.0" font-size="10.5" fill="#444444" font-weight="bold">REACHED MOST OF THE PEOPLE WITH THE QUESTION</text>
+<line x1="20.0" y1="110.0" x2="662.0" y2="110.0" stroke="#cccccc" stroke-width="0.8"/>
+<text x="20.0" y="132.0" font-size="12" fill="#000000" font-weight="bold">Thermometer</text>
+<text x="20.0" y="146.0" font-size="10" fill="#444444">home since about 1870</text>
+<rect x="228.0" y="131.0" width="434.0" height="10.0" fill="#000000"/>
+<text x="20.0" y="172.0" font-size="12" fill="#000000" font-weight="bold">Bathroom scale</text>
+<text x="20.0" y="186.0" font-size="10" fill="#444444">about 80% of US homes (1991)</text>
+<rect x="228.0" y="171.0" width="434.0" height="10.0" fill="#000000"/>
+<text x="20.0" y="212.0" font-size="12" fill="#000000" font-weight="bold">Glucose meter</text>
+<text x="20.0" y="226.0" font-size="10" fill="#444444">87% of insulin users, daily (2006)</text>
+<line x1="228.0" y1="216.0" x2="340.2" y2="216.0" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="340.2" y="211.0" width="321.8" height="10.0" fill="#000000"/>
+<circle cx="263.1" cy="216.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="263.1" y="207.0" font-size="10" fill="#444444" text-anchor="middle">meter for doctors</text>
+<circle cx="340.2" cy="216.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="344.2" y="207.0" font-size="10" fill="#444444" text-anchor="start">home meters</text>
+<circle cx="462.9" cy="216.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="466.9" y="207.0" font-size="10" fill="#444444" text-anchor="start">Medicare pays for all</text>
+<text x="20.0" y="252.0" font-size="12" fill="#000000" font-weight="bold">Pregnancy test</text>
+<text x="20.0" y="266.0" font-size="10" fill="#444444">about 3 in 4 use one first</text>
+<line x1="228.0" y1="256.0" x2="312.1" y2="256.0" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="312.1" y="251.0" width="349.9" height="10.0" fill="#000000"/>
+<circle cx="312.1" cy="256.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="316.1" y="247.0" font-size="10" fill="#444444" text-anchor="start">home kit</text>
+<circle cx="389.3" cy="256.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="393.3" y="247.0" font-size="10" fill="#444444" text-anchor="start">one-step stick</text>
+<text x="20.0" y="292.0" font-size="10.5" fill="#444444" font-weight="bold">GOT PARTWAY</text>
+<line x1="20.0" y1="296.0" x2="662.0" y2="296.0" stroke="#cccccc" stroke-width="0.8"/>
+<text x="20.0" y="318.0" font-size="12" fill="#000000" font-weight="bold">Glucose sensor (CGM)</text>
+<text x="20.0" y="332.0" font-size="10" fill="#444444">57% of adults with type 1 (2021-23)</text>
+<rect x="466.4" y="317.0" width="176.7" height="10.0" fill="#b5b5b5"/>
+<rect x="643.1" y="317.0" width="18.9" height="10.0" fill="#000000"/>
+<circle cx="466.4" cy="322.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="466.4" y="313.0" font-size="10" fill="#444444" text-anchor="middle">readings hidden</text>
+<circle cx="597.5" cy="322.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="593.5" y="313.0" font-size="10" fill="#444444" text-anchor="end">no routine pricks</text>
+<circle cx="643.1" cy="322.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="639.1" y="339.0" font-size="10" fill="#444444" text-anchor="end">over the counter</text>
+<text x="20.0" y="358.0" font-size="12" fill="#000000" font-weight="bold">Home sleep test</text>
+<text x="20.0" y="372.0" font-size="10" fill="#444444">nearly 1 in 3 tests (2019)</text>
+<line x1="298.1" y1="362.0" x2="530.9" y2="362.0" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="530.9" y="357.0" width="131.1" height="10.0" fill="#b5b5b5"/>
+<circle cx="530.9" cy="362.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="526.9" y="353.0" font-size="10" fill="#444444" text-anchor="end">Medicare accepts home tests</text>
+<text x="20.0" y="398.0" font-size="12" fill="#000000" font-weight="bold">HIV self-test</text>
+<text x="20.0" y="412.0" font-size="10" fill="#444444">UK: illegal to sell until 2014</text>
+<line x1="368.2" y1="402.0" x2="448.9" y2="402.0" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="448.9" y="397.0" width="114.3" height="10.0" fill="#b5b5b5"/>
+<rect x="563.1" y="397.0" width="98.9" height="10.0" fill="#000000"/>
+<circle cx="389.3" cy="402.0" r="5.2" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="389.3" y="406.3" font-size="13" fill="#000000" font-weight="bold" text-anchor="middle">×</text>
+<text x="393.3" y="393.0" font-size="10" fill="#444444" text-anchor="start">FDA won't consider it</text>
+<circle cx="448.9" cy="402.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="444.9" y="419.0" font-size="10" fill="#444444" text-anchor="end">mail-in kit</text>
+<circle cx="563.1" cy="402.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="559.1" y="393.0" font-size="10" fill="#444444" text-anchor="end">on the shelf</text>
+<text x="20.0" y="438.0" font-size="12" fill="#000000" font-weight="bold">Hearing aid</text>
+<text x="20.0" y="452.0" font-size="10" fill="#444444">39% of adults with hearing trouble</text>
+<rect x="228.0" y="437.0" width="405.3" height="10.0" fill="#b5b5b5"/>
+<rect x="633.3" y="437.0" width="28.7" height="10.0" fill="#000000"/>
+<circle cx="633.3" cy="442.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="629.3" y="433.0" font-size="10" fill="#444444" text-anchor="end">over the counter</text>
+<text x="20.0" y="478.0" font-size="12" fill="#000000" font-weight="bold">23andMe health reports</text>
+<text x="20.0" y="492.0" font-size="10" fill="#444444">15m customers, 560,000 paying</text>
+<rect x="528.8" y="477.0" width="42.1" height="10.0" fill="#000000"/>
+<rect x="570.9" y="477.0" width="23.8" height="10.0" fill="url(#hatch)" stroke="#000000" stroke-width="0.6"/>
+<rect x="594.7" y="477.0" width="67.3" height="10.0" fill="#000000"/>
+<circle cx="570.9" cy="482.0" r="5.2" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="570.9" y="486.3" font-size="13" fill="#000000" font-weight="bold" text-anchor="middle">×</text>
+<text x="566.9" y="473.0" font-size="10" fill="#444444" text-anchor="end">halted</text>
+<circle cx="594.7" cy="482.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="598.7" y="473.0" font-size="10" fill="#444444" text-anchor="start">back, narrower</text>
+<circle cx="650.1" cy="482.0" r="5.2" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="650.1" y="486.3" font-size="13" fill="#000000" font-weight="bold" text-anchor="middle">×</text>
+<text x="646.1" y="499.0" font-size="10" fill="#444444" text-anchor="end">bankrupt</text>
+<text x="20.0" y="518.0" font-size="10.5" fill="#444444" font-weight="bold">STUCK AT THE DOOR</text>
+<line x1="20.0" y1="522.0" x2="662.0" y2="522.0" stroke="#cccccc" stroke-width="0.8"/>
+<text x="20.0" y="544.0" font-size="12" fill="#000000" font-weight="bold">Home cholesterol</text>
+<text x="20.0" y="558.0" font-size="10" fill="#444444">statins still need a prescription</text>
+<line x1="228.0" y1="548.0" x2="425.7" y2="548.0" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="425.7" y="543.0" width="236.3" height="10.0" fill="#000000"/>
+<circle cx="425.7" cy="548.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="421.7" y="539.0" font-size="10" fill="#444444" text-anchor="end">home test</text>
+<circle cx="473.4" cy="548.0" r="5.2" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="473.4" y="552.3" font-size="13" fill="#000000" font-weight="bold" text-anchor="middle">×</text>
+<circle cx="508.5" cy="548.0" r="5.2" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="508.5" y="552.3" font-size="13" fill="#000000" font-weight="bold" text-anchor="middle">×</text>
+<circle cx="528.8" cy="548.0" r="5.2" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="528.8" y="552.3" font-size="13" fill="#000000" font-weight="bold" text-anchor="middle">×</text>
+<text x="532.8" y="539.0" font-size="10" fill="#444444" text-anchor="start">OTC statins rejected</text>
+<text x="20.0" y="584.0" font-size="12" fill="#000000" font-weight="bold">Warfarin check (INR)</text>
+<text x="20.0" y="598.0" font-size="10" fill="#444444">under 1% of those eligible (2005)</text>
+<line x1="228.0" y1="588.0" x2="487.4" y2="588.0" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="487.4" y="583.0" width="174.6" height="10.0" fill="#b5b5b5"/>
+<circle cx="487.4" cy="588.0" r="3.6" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+<text x="483.4" y="579.0" font-size="10" fill="#444444" text-anchor="end">Medicare covers</text>
+<circle cx="549.1" cy="588.0" r="5.2" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="549.1" y="592.3" font-size="13" fill="#000000" font-weight="bold" text-anchor="middle">×</text>
+<text x="553.1" y="579.0" font-size="10" fill="#444444" text-anchor="start">pills that need no test</text>
+</svg>
